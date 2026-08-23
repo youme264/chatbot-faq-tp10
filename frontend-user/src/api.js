@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8000/api";
+const API_URL = import.meta.env.PROD ? "/api" : "http://127.0.0.1:8000/api";
 
 export async function askQuestion(question) {
   const res = await fetch(`${API_URL}/chat`, {
